@@ -1,0 +1,14 @@
+{
+  "folders": [
+    {
+      "name": "swiftcart-fullstack",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/.packages": true,
+      "**/__pycache__": true
+    }
+  }
+}
